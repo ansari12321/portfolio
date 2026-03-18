@@ -88,8 +88,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-slate-300 mb-1 block">Email</p>
-                  <a href="mailto:divyanshuvats1006@gmail.com" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
-                    divyanshuvats1006@gmail.com
+                  <a href="mailto:ansarihasamuddin852@gmail.com" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
+                    ansarihasamuddin852@gmail.com
                   </a>
                 </div>
               </div>
@@ -100,8 +100,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-slate-300 mb-1 block">Phone</p>
-                  <a href="tel:+918278478622" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm">
-                    +91-8278478622
+                  <a href="tel:+918874167474" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm">
+                    +91-8874167474
                   </a>
                 </div>
               </div>
@@ -112,8 +112,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-slate-300 mb-1 block">LinkedIn</p>
-                  <a href="https://linkedin.com/in/divyanshuvats-" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
-                    linkedin.com/in/divyanshuvats-
+                  <a href="https://linkedin.com/in/hasamuddinLinkedin" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
+                    linkedin.com/in/hasamuddinLinkedin
                   </a>
                 </div>
               </div>
@@ -124,8 +124,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-slate-300 mb-1 block">GitHub</p>
-                  <a href="https://github.com/divyanshuvats10" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
-                    github.com/divyanshuvats10
+                  <a href="https://github.com/ansari12321" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-indigo-400 transition-colors text-sm break-all">
+                    github.com/ansari12321
                   </a>
                 </div>
               </div>
